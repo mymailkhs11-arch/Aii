@@ -1,0 +1,12 @@
+fastapi<0.100
+pydantic<2
+starlette<0.28.0
+uvicorn[standard]
+sqlalchemy
+python-multipart
+aiofiles
+httpx
+requests
+python-dotenv
+edge-tts
+python-docx
